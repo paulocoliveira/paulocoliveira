@@ -26,6 +26,7 @@ I build small, reproducible experiments that check whether an agent's "done" mat
 - [From Coverage to Confidence: A Practical Decision Framework for Testing AI Systems](https://lnkd.in/p/e8G7akCC), Software-QS-Tag 2026, Frankfurt
 - [How to Test AI Systems in Practice: The H.E.U.R.I.S.T.I.C AI Heuristic](https://lnkd.in/p/eyyUP_pJ), VLCTESTING 2026
 - [Exploratory Testing for AI Systems](https://lnkd.in/p/evGdisKf), SEETEST 2026, Ljubljana
+- [Stop just prompting: turn your QA knowledge into an AI tool](https://github.com/paulocoliveira/qa-ai-workflow-demo), The Test Tribe Porto meetup, Aug 2026
 - Articles on the LambdaTest Blog and [Medium](https://paulocoliveira.medium.com/).
 
 ## Community
