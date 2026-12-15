@@ -1,6 +1,6 @@
 # Paulo Oliveira
 
-QA Lead at [Mindera](https://mindera.com) with 17+ years in QA, now testing AI systems: agents, MCP tool calls and LLM evals.
+QA Lead with 20+ years of experience in software testing. I test AI agents and MCP tools, build evals, and speak in international conferences.
 
 I build small, reproducible experiments that check whether an agent's "done" matches the real state. Chapter Lead at The Test Tribe Porto, speaker and mentor.
 
